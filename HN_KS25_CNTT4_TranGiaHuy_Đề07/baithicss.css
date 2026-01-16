@@ -1,0 +1,318 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+ 
+}
+h1 {
+    padding: 10px;
+}
+#khampha {
+    padding:10px;
+}
+nav {
+    position:fixed;
+    left:0;
+    z-index: 100;
+    top:0;
+    width:100%;
+    padding:20px;
+    background-color: #314558;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+.tieude {
+    background-color:#2C3E50 ;
+    color: azure;
+    text-align: center;
+    padding:30px;
+    
+}
+
+.dautrang {
+    color:aliceblue;
+    background-color: #2C3E50;
+    text-align: center;
+    padding: 125px;
+}
+#nut1 {
+    background-color: #3498DB;
+    color:aliceblue;
+    padding: 20px;
+    border-radius: 15px;
+    
+}
+#nut2 {
+    background-color: #2C3E50;
+    color: aliceblue;
+    padding: 20px;
+    border-radius: 15px;
+}
+.about {
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.about-title {
+  font-size: 28px;
+  color: #1e90ff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.about-title .icon {
+  font-size: 26px;
+}
+
+.title-line {
+  height: 2px;
+  background-color: #1e90ff;
+  margin: 10px 0 25px;
+}
+
+.about-info {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.about-info li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #1e90ff;
+}
+
+.about-info li strong {
+  color: #1e90ff;
+}
+
+.about-info .icon {
+  margin-right: 8px;
+}
+
+.about-desc {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+}
+.sp {
+    background-color: rgba(240, 248, 255, 0.722);
+}
+.spnb {
+    text-align: center;
+    padding: 10px;
+}
+.sanp {
+    background-color:aliceblue;
+    padding: 5px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+}
+
+.featured {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.featured-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #2c3e50;
+}
+
+.featured-box {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 0;
+}
+
+.product-item {
+  display: flex;
+  align-items: center;
+  padding: 20px 30px;
+  gap: 20px;
+}
+
+.product-item + .product-item {
+  border-top: 1px solid #eee;
+}
+
+
+
+.product-icon {
+  font-size: 36px;
+  width: 50px;
+}
+
+.product-info h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.price {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.price .new {
+  color: #1e90ff;
+  font-weight: bold;
+}
+
+.price .old {
+  color: #f6f8fb;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f6f8fb;
+}
+
+.compare {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.compare-title {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.table-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: #fdfbfb;
+  /* border-radius: 15px; */
+  overflow: hidden;
+  
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.compare-table thead {
+  background: #2c3e50;
+}
+
+.compare-table th {
+  color: #fdfbfb;
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.compare-table td {
+  padding: 16px;
+  border-bottom: 1px solid #fdfbfb;
+}
+
+.compare-table tbody tr:hover {
+  background: #fdfbfb;
+}
+
+.sale {
+  color: #1e90ff;
+  font-weight: bold;
+}
+
+.save {
+  color: #1e90ff;
+  font-weight: 600;
+}
+
+.rating {
+  color: #f1c40f;
+  font-size: 18px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #fdfbfb;
+  margin: 0;
+}
+
+
+.contact {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 32px;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  border: 1px solid #fdfbfb;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #3498db;
+}
+
+.contact-form button {
+  width: 180px;
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #3498db;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #2c80b4;
+}
+
+
+.footer {
+  background: #2c3e50;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer a {
+  color: #f1c40f;
+  text-decoration: none;
+  margin: 0 4px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+
+
+
